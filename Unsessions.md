@@ -19,3 +19,10 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 * __Hosted by:__ Andrew Turley [@casio_juarez](https://twitter.com/casio_juarez)
 * __Description:__ [Pony](https://ponylang.org) is a type-safe, compiled, actor-based programming language that provides compile-time data safety guarantees. Two of the most interesting features are the reference capability system that guarantees safety by controlling how objects can be shared between actors, and the event-based runtime. In this session I'll spend some time introducing Pony and then answer questions and walk through some code. By the end of the session participants should feel like they know what makes Pony unique and have a good feel for the kinds of problems they might tackle with it.
 * __Interest__: 
+
+
+### Functional package management and deployment with Nix
+
+* __Hosted by:__ Vaibhav Sagar [@vbhvsgr](https://twitter.com/vbhvsgr)
+* __Description:__ [Nix](https://nixos.org/nix/) is a package manager, and a programming language to for writing packages in that package manager, that enables reliable and reproducible software development workflows, e.g. a reproducible dev environment, a package that installs correctly every time, and even pain-free service deployments. In this session I plan to demonstrate packaging and deploying software with Nix, after which I will take questions. By the end of the session participants should have a working understanding of what problems Nix can solve and how to integrate it into their software development workflows.
+* __Interest__: 
