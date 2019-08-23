@@ -30,5 +30,5 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 ### The State Of Wireless Radio Tech in 2019 (alt. title 'Wow, Bluetooth Sucks Ass, Huh')
 
 * __Hosted by:__ Ben Leggett [@bleggett](https://twitter.com/bleggett)
-* __Description:__ Let's sit down and chat about various kinds of wireless radio tech (LoRA, LTE (4G/5G/NB), Bluetooth, Sigfox, and stuff I don't know much about like Wize), their positives and negatives, and the current state of PANs/LPWAN stacks and radio tech for both the tinkerer and commercial uses. This will be less of a directed session and more of a basic overview+Q&A+roundtable chat for the curious and/or the interested.
+* __Description:__ Let's sit down and chat about various kinds of wireless radio tech (LoRA, LTE (4G/5G/NB), Bluetooth, Sigfox, and stuff I don't know much about like Wize), their positives and negatives, and the current state of PANs/LPWAN stacks and radio tech for both the tinkerer and commercial uses. This will be less of a directed session and more of a basic overview leading into a Q&A+roundtable chat for the curious and/or the interested.
 * __Interest__:
