@@ -32,3 +32,9 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 * __Hosted by:__ Ben Leggett [@bleggett](https://twitter.com/bleggett)
 * __Description:__ Let's sit down and chat about various kinds of wireless radio tech (LoRA, LTE (4G/5G/NB), Bluetooth, Sigfox, and stuff I don't know much about like Wize), their positives and negatives, and the current state of PANs/LPWAN stacks and radio tech for both the tinkerer and commercial uses. This will be less of a directed session and more of a basic overview leading into a Q&A+roundtable chat for the curious and/or the interested.
 * __Interest__:
+
+### Healthcare tech, HIPAA, HITRUST, and PHI
+
+* __Hosted by:__ [@compiledwrong](https://twitter.com/compiledwrong)
+* __Description:__ Chat about the quirks of working in healthcare tech, signing BAAs, audits, query logging, the incredible frustration of american healthcare payer systems (insight on other countries very welcome!), flat-files, pharmacy APIs and pharmacy switch integration. If you were at HIMSS we'd love to hear a recap/highlights :)
+* __Interest__: 
