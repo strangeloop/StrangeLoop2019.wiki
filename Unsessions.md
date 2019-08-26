@@ -18,14 +18,14 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 
 * __Hosted by:__ Andrew Turley [@casio_juarez](https://twitter.com/casio_juarez)
 * __Description:__ [Pony](https://ponylang.org) is a type-safe, compiled, actor-based programming language that provides compile-time data safety guarantees. Two of the most interesting features are the reference capability system that guarantees safety by controlling how objects can be shared between actors, and the event-based runtime. In this session I'll spend some time introducing Pony and then answer questions and walk through some code. By the end of the session participants should feel like they know what makes Pony unique and have a good feel for the kinds of problems they might tackle with it.
-* __Interest__: 
+* __Interest__: [@dave_yarwood]
 
 
 ### Functional package management and deployment with Nix
 
 * __Hosted by:__ Vaibhav Sagar [@vbhvsgr](https://twitter.com/vbhvsgr)
 * __Description:__ [Nix](https://nixos.org/nix/) is a package manager, and a programming language to for writing packages in that package manager, that enables reliable and reproducible software development workflows, e.g. a reproducible dev environment, a package that installs correctly every time, and even pain-free service deployments. In this session I plan to demonstrate packaging and deploying software with Nix, after which I will take questions. By the end of the session participants should have a working understanding of what problems Nix can solve and how to integrate it into their software development workflows.
-* __Interest__: @phanboy_iv @rfn
+* __Interest__: @phanboy_iv @rfn [@dave_yarwood]
 
 ### The State Of Wireless Radio Tech in 2019 (alt. title 'Wow, Bluetooth Sucks Ass, Huh')
 
@@ -38,3 +38,5 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 * __Hosted by:__ [@compiledwrong](https://twitter.com/compiledwrong)
 * __Description:__ Chat about the quirks of working in healthcare tech, signing BAAs, audits, query logging, the incredible frustration of american healthcare payer systems (insight on other countries very welcome!), flat-files, pharmacy APIs and pharmacy switch integration. If you were at HIMSS we'd love to hear a recap/highlights :)
 * __Interest__: [@kf](https://twitter.com/kf) [@aefernandes](https://twitter.com/ae_fernandes)
+
+[@dave_yarwood]: https://twitter.com/dave_yarwood
