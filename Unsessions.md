@@ -25,7 +25,7 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 
 * __Hosted by:__ Vaibhav Sagar [@vbhvsgr](https://twitter.com/vbhvsgr)
 * __Description:__ [Nix](https://nixos.org/nix/) is a package manager, and a programming language to for writing packages in that package manager, that enables reliable and reproducible software development workflows, e.g. a reproducible dev environment, a package that installs correctly every time, and even pain-free service deployments. In this session I plan to demonstrate packaging and deploying software with Nix, after which I will take questions. By the end of the session participants should have a working understanding of what problems Nix can solve and how to integrate it into their software development workflows.
-* __Interest__: @phanboy_iv @rfn [@dave_yarwood] @johnicholas
+* __Interest__: @phanboy_iv @rfn [@dave_yarwood](https://twitter.com/dave_yarwood) @johnicholas
 
 ### The State Of Wireless Radio Tech in 2019 (alt. title 'Wow, Bluetooth Sucks Ass, Huh')
 
