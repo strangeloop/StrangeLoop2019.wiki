@@ -50,4 +50,4 @@ _(Also, it should be acknowledged this topic sits precariously in a time when ch
 
 * __Hosted by:__ Marshall Thompson, Ben Kamphaus
 * __Description:__ Come discuss Datomic with other users and (at least one) member of the Datomic team. Short intro to Datomic and lots of Q&A
-* __Interest__: 
+* __Interest__: [@ericyoshimura_](https://twitter.com/ericyoshimura_) [@riadvargas](https://twitter.com/riadvargas)
