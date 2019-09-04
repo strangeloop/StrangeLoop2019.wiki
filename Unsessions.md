@@ -67,4 +67,4 @@ Blockchains are fun, but in the spirit of StrangeLoop, we’ll host a session of
 
 * __Hosted by:__ Jeremy Taylor [@refset](https://twitter.com/refset), Jon Pither [@jonpither](https://twitter.com/jonpither)
 * __Description:__ [Crux](https://juxt.pro/crux), as featured earlier the same day in "[Temporal Databases for Streaming Architectures](https://www.thestrangeloop.com/2019/temporal-databases-for-streaming-architectures.html)", is an unbundled database that provides bitemporal versioning, eviction and consistent ad-hoc Datalog queries on top of Kafka. We will walk through a few [interplanetary tutorials](https://juxt.pro/blog/posts/crux-tutorial-setup.html), lift the hood on some interesting internals (Clojure!) and give a tour of the user interface. Q&A throughout.
-* __Interest__: [@justinmimbs](https://github.com/justinmimbs)
+* __Interest__: [@justinmimbs] [@luciodale](https://github.com/justinmimbs)
