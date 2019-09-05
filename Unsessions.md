@@ -25,7 +25,7 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 
 * __Hosted by:__ Vaibhav Sagar [@vbhvsgr](https://twitter.com/vbhvsgr)
 * __Description:__ [Nix](https://nixos.org/nix/) is a package manager, and a programming language for writing packages in that package manager, that enables reliable and reproducible software development workflows, e.g. a reproducible dev environment, a package that installs correctly every time, and even pain-free service deployments. In this session I plan to demonstrate packaging and deploying software with Nix, after which I will take questions and/or start a discussion. By the end of the unsession participants should have a working understanding of what problems Nix can solve and how to integrate it into their software development workflows.
-* __Interest__: @phanboy_iv @rfn [@dave_yarwood](https://twitter.com/dave_yarwood) @johnicholas @senorsmile
+* __Interest__: @phanboy_iv @rfn [@dave_yarwood](https://twitter.com/dave_yarwood) @johnicholas @senorsmile [@absynce](https://twitter.com/absynce)
 
 ### The State Of Wireless Radio Tech in 2019 (alt. title 'Wow, Bluetooth Sucks Ass, Huh')
 
@@ -44,7 +44,7 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 * __Hosted by:__ Andrew Lenards (gh: [@lenards](https://github.com/lenards), t: [@alenards](https://twitter.com/))
 * __Description:__ In a time when _everything_ can be optimized for productivity, there is **always** something you could be doing. What if we made time to "do nothing" as an antidote to all these _somethings_? The Dutch call it ["Niksen."](https://time.com/5622094/what-is-niksen/) And, as researcher Carolien Hamming is quick to point out, they did _not_ invent or discover this. It has been a thread throughout cultures. Recent research indicates a "purposeless" approach helps manage stress & recover from burnout. Jenny Odell's recent ["How to Do Nothing"](https://www.penguinrandomhouse.com/books/600671/how-to-do-nothing-by-jenny-odell/9781612197494/) even offers this as an approach to "Stand Apart", where choosing to "do nothing" becomes quite meaningful. As a meditating coach, Andrew will provide an introduction topic and offer an _optional_ guided meditation in a technique aptly named "Do Nothing." 
 _(Also, it should be acknowledged this topic sits precariously in a time when choosing to "do nothing" comes out of, or signals, privilege; though, this approach may be an act of self-preservation. The topic is offered for consideration with our context in mind)_
-* __Interest__: [@tennety](https://twitter.com/tennety) @saadasif
+* __Interest__: [@tennety](https://twitter.com/tennety) @saadasif [@absynce](https://twitter.com/absynce)
 
 ### Datomic
 
