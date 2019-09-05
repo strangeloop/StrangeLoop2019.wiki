@@ -56,7 +56,7 @@ _(Also, it should be acknowledged this topic sits precariously in a time when ch
 * __Hosted by:__ João Peixoto [@joaomppeixoto](https://twitter.com/joaomppeixoto), Kristie Howard [@kristiehow](http://twitter.com/kristiehow), Prasanna Gautam [@prasincs](https://twitter.com/prasincs)
 * __Description:__ At the heart of each blockchain, a very hard consensus problem is being solved. Often called the Byzantine Fault Tolerance problem - blockchains represent the various technical approaches to solve the problem of keeping thousands of strangers honest and consistent. Each block stores information like hash of previous block, data, time, and balances and accounts where transactions are being made. You can take it a step further and treat them as individual state machines or even turing machines! However, these systems are designed by and for people, and often contain the economic incentives and historical lineage of reasons why each blockchain came to exist. We have had the unique opportunity to work with different blockchains that have made different tradeoffs in these dimensions and would love to discuss more. Are blockchains standing atop the shoulders of giants? Or reinventing whole new concepts of money, accounts, balances, and transfer of value?
 Blockchains are fun, but in the spirit of StrangeLoop, we’ll host a session of talkchain where you get to ask each other and us questions.
-* __Interest__: 
+* __Interest__: @luisc
 
 ### End-to-end Type Safety with GraphQL
 * __Hosted by:__ João Peixoto [@joaomppeixoto](https://twitter.com/joaomppeixoto), Kristie Howard [@kristiehow](http://twitter.com/kristiehow), Prasanna Gautam [@prasincs](https://twitter.com/prasincs)
