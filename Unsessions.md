@@ -76,7 +76,7 @@ Blockchains are fun, but in the spirit of StrangeLoop, we’ll host a session of
 
 * __Description:__ While studying the history of particle physics, I couldn't help but notice how the early years (1940's‒50's) drove innovations in electronic computing. The first (non-classified) digital computer, ENIAC, was designed by John Mauchly for ballistics, repurposed for the Manhattan Project by John von Neumann, and applied to particle simulations by Nicholas Metropolis—all physicists. By 1957, physicists were building Franckensteins (with a "c"), human-computer interfaces to speed up batch processing of bubble chamber photos. Meanwhile, computer science branched out in a different direction: interactivity, from time-sharing to graphical user interfaces to social networking. Another, often hidden, part of this story is that the majority of the programmers in both worlds were women (all of the ENIAC programmers, for instance). Much of this diversity was lost by the 1980's, when computing entered mainstream culture. I'd like to host an unsession that isn't a formal talk but a meeting to share resources—I'll show pictures, anecdotes, and sources that I've found with the intention of being interrupted by whatever you have to share.
 
-* __Interest__: add your Twitter ID or name if interested in this talk
+* __Interest__: @luisc
 
 ### Let's talk about Web Performance
 
@@ -84,4 +84,4 @@ Blockchains are fun, but in the spirit of StrangeLoop, we’ll host a session of
 
 * __Description:__ I have been working as a web performance engineer at Verizon Media since the last two years. We have been closely analyzing and evaluating various rendering strategies and performance methods, some of which worked and some of which did not. In this talk, I would love to share all those insights and tips on how to build a web application with performance as a first class citizen. At the same time, I will also try to convince you in how having a separate team to manage performance is a win-win. We will be starting all the way down from the network layer and moving on upwards to the application layer to see how we can optimize each step. I will be taking an example web application which isn't that performant and moving towards making it highly performant.
 
-* __Interest__: add your Twitter ID or name if interested in this talk
+* __Interest__: @luisc
