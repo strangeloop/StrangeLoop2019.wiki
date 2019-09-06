@@ -7,5 +7,5 @@ This page should be used to propose lightning talks for Strange Loop 2019. This 
 
 ---
 
- * **Noticing Through Looking & Seeing** by **Andrew Lenards** ([@alenards](https://twitter.com/alenards)) - We inhabit a designed world where the intentional of those shaping it may not even be _noticed_. By shifting to conscious _looking_ and _seeing_, we can fuel a natural interest and curiosity that can enrich our daily lives. _(speaker also proposed an Unsession)_
+ * **Noticing Through Looking & Seeing** by **Andrew Lenards** ([@alenards](https://twitter.com/alenards)) - We inhabit a designed world where the intentional of those shaping it may not even be _noticed_. By shifting to conscious _looking_ and _seeing_, we can fuel a natural interest and curiosity that can enrich our daily lives. _(speaker also proposed [an Unsession](https://github.com/strangeloop/StrangeLoop2019/wiki/Unsessions#the-dutch-call-it-niksen))_
 
