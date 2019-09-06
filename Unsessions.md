@@ -18,7 +18,7 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 
 * __Hosted by:__ Andrew Turley [@casio_juarez](https://twitter.com/casio_juarez)
 * __Description:__ [Pony](https://ponylang.org) is a type-safe, compiled, actor-based programming language that provides compile-time data safety guarantees. Two of the most interesting features are the reference capability system that guarantees safety by controlling how objects can be shared between actors, and the event-based runtime. In this session I'll ♡spend some time introducing Pony and then answer questions and walk through some code. By the end of the session participants should feel like they know what makes Pony unique and have a good feel for the kinds of problems they might tackle with it.
-* __Interest__: [@dave_yarwood](https://twitter.com/dave_yarwood) @saadasif @seancribbs
+* __Interest__: [@dave_yarwood](https://twitter.com/dave_yarwood) @saadasif @seancribbs [@yanowitz](https://twitter.com/yanowitz)
 
 
 ### Functional package management and deployment with Nix
@@ -61,14 +61,14 @@ Blockchains are fun, but in the spirit of StrangeLoop, we’ll host a session of
 ### End-to-end Type Safety with GraphQL
 * __Hosted by:__ João Peixoto [@joaomppeixoto](https://twitter.com/joaomppeixoto), Kristie Howard [@kristiehow](http://twitter.com/kristiehow), Prasanna Gautam [@prasincs](https://twitter.com/prasincs)
 * __Description:__ In most web applications, the frontend and backend of a project are tied together by a REST API, with little-to-no guarantee that changes to the backend or the API will not break the frontend. In this session, we will cover how GraphQL’s strongly typed schema can protect you from ever breaking your client-server API contract again, saving you countless hours on mistakes, typos, and incompatibilities. We will demonstrate how you can use GraphQL tooling to seamlessly explore your API schema with autocomplete, generate custom TypeScript/Flow types based on your API queries, and integrate those types to achieve full type-safety from the backend all the way to the frontend. Join us if you’re curious about GraphQL or if you’ve been using it for years - no matter the level we’re happy to chat!
-* __Interest__: @CraigTreptow @mjec
+* __Interest__: @CraigTreptow @mjec [@yanowitz](https://twitter.com/yanowitz)
 
 ### Crux - build your own bitemporal database
 
 * __Hosted by:__ Jeremy Taylor [@refset](https://twitter.com/refset), Jon Pither [@jonpither](https://twitter.com/jonpither)
 * __Description:__ [Crux](https://juxt.pro/crux), as featured earlier the same day in "[Temporal Databases for Streaming Architectures](https://www.thestrangeloop.com/2019/temporal-databases-for-streaming-architectures.html)", is an unbundled database that provides bitemporal versioning, eviction and consistent ad-hoc Datalog queries on top of Kafka. We will walk through a few [interplanetary tutorials](https://juxt.pro/blog/posts/crux-tutorial-setup.html), lift the hood on some interesting internals (Clojure!) and give a tour of the user interface. Q&A throughout.
 * __Interest__: [@justinmimbs](https://github.com/justinmimbs),
- [@luciodale](https://github.com/luciodale)
+ [@luciodale](https://github.com/luciodale) [@yanowitz](https://twitter.com/yanowitz)
 
 ### The divergent histories of particle physics and computing
 
