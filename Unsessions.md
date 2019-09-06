@@ -69,3 +69,11 @@ Blockchains are fun, but in the spirit of StrangeLoop, we’ll host a session of
 * __Description:__ [Crux](https://juxt.pro/crux), as featured earlier the same day in "[Temporal Databases for Streaming Architectures](https://www.thestrangeloop.com/2019/temporal-databases-for-streaming-architectures.html)", is an unbundled database that provides bitemporal versioning, eviction and consistent ad-hoc Datalog queries on top of Kafka. We will walk through a few [interplanetary tutorials](https://juxt.pro/blog/posts/crux-tutorial-setup.html), lift the hood on some interesting internals (Clojure!) and give a tour of the user interface. Q&A throughout.
 * __Interest__: [@justinmimbs](https://github.com/justinmimbs),
  [@luciodale](https://github.com/luciodale)
+
+### The divergent histories of particle physics and computing
+
+* __Hosted by:__ Jim Pivarski (gh: [@jpivarski](https://github.com/jpivarski))
+
+* __Description:__ While studying the history of particle physics, I couldn't help but notice how the early years (1940's‒50's) drove innovations in electronic computing. The first (non-classified) digital computer, ENIAC, was designed by John Mauchly for ballistics, repurposed for the Manhattan Project by John von Neumann, and applied to particle simulations by Nicholas Metropolis—all physicists. By 1957, physicists were building Franckensteins (with a "c"), human-computer interfaces to speed up batch processing of bubble chamber photos. Meanwhile, computer science branched out in a different direction: interactivity, from time-sharing to graphical user interfaces to social networking. Another, often hidden, part of this story is that the majority of the programmers in both worlds were women (all of the ENIAC programmers, for instance). Much of this diversity was lost by the 1980's, when computing entered mainstream culture. I'd like to host an unsession that isn't a formal talk but a meeting to share resources—I'll show pictures, anecdotes, and sources that I've found with the intention of being interrupted by whatever you have to share.
+
+* __Interest__: add your Twitter ID or name if interested in this talk
