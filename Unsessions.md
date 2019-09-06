@@ -25,11 +25,11 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 
 * __Hosted by:__ Vaibhav Sagar [@vbhvsgr](https://twitter.com/vbhvsgr)
 * __Description:__ [Nix](https://nixos.org/nix/) is a package manager, and a programming language for writing packages in that package manager, that enables reliable and reproducible software development workflows, e.g. a reproducible dev environment, a package that installs correctly every time, and even pain-free service deployments. In this session I plan to demonstrate packaging and deploying software with Nix, after which I will take questions and/or start a discussion. By the end of the unsession participants should have a working understanding of what problems Nix can solve and how to integrate it into their software development workflows.
-* __Interest__: @phanboy_iv @rfn [@dave_yarwood](https://twitter.com/dave_yarwood) @johnicholas @senorsmile [@absynce](https://twitter.com/absynce) [@joedevivo](https://twitter.com/joedevivo) [@mioalter](https://twitter.com/mioalter) [pix0r](https://twitter.com/pix0r) @CraigTreptow
+* __Interest__: [@bleggett](https://twitter.com/phanboy_iv) @rfn [@dave_yarwood](https://twitter.com/dave_yarwood) @johnicholas @senorsmile [@absynce](https://twitter.com/absynce) [@joedevivo](https://twitter.com/joedevivo) [@mioalter](https://twitter.com/mioalter) [pix0r](https://twitter.com/pix0r) @CraigTreptow
 
 ### The State Of Wireless Radio Tech in 2019 (alt. title 'Wow, Bluetooth Sucks Ass, Huh')
 
-* __Hosted by:__ Ben Leggett [@bleggett](https://twitter.com/bleggett)
+* __Hosted by:__ Ben Leggett [@bleggett](https://twitter.com/phanboy_iv)
 * __Description:__ Let's sit down and chat about various kinds of wireless radio tech (LoRA, LTE (4G/5G/NB), Bluetooth, Sigfox, and stuff I don't know much about like Wize), their positives and negatives, and the current state of PANs/LPWAN/mesh stacks and radio tech for both the tinkerer and commercial uses. This will be less of a directed session and more of a basic overview leading into a Q&A+roundtable chat for the curious and/or the interested.
 * __Interest__: @zyffer
 
