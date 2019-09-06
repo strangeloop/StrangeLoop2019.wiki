@@ -25,7 +25,7 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 
 * __Hosted by:__ Vaibhav Sagar [@vbhvsgr](https://twitter.com/vbhvsgr)
 * __Description:__ [Nix](https://nixos.org/nix/) is a package manager, and a programming language for writing packages in that package manager, that enables reliable and reproducible software development workflows, e.g. a reproducible dev environment, a package that installs correctly every time, and even pain-free service deployments. In this session I plan to demonstrate packaging and deploying software with Nix, after which I will take questions and/or start a discussion. By the end of the unsession participants should have a working understanding of what problems Nix can solve and how to integrate it into their software development workflows.
-* __Interest__: [@bleggett](https://twitter.com/phanboy_iv) @rfn [@dave_yarwood](https://twitter.com/dave_yarwood) @johnicholas @senorsmile [@absynce](https://twitter.com/absynce) [@joedevivo](https://twitter.com/joedevivo) [@mioalter](https://twitter.com/mioalter) [pix0r](https://twitter.com/pix0r) @CraigTreptow [@thejdeep](https://twitter.com/thejdeep)
+* __Interest__: [@bleggett](https://twitter.com/phanboy_iv) @rfn [@dave_yarwood](https://twitter.com/dave_yarwood) @johnicholas @senorsmile [@absynce](https://twitter.com/absynce) [@joedevivo](https://twitter.com/joedevivo) [@mioalter](https://twitter.com/mioalter) [@pix0r](https://twitter.com/pix0r) @CraigTreptow [@thejdeep](https://twitter.com/thejdeep)
 
 ### The State Of Wireless Radio Tech in 2019 (alt. title 'Wow, Bluetooth Sucks Ass, Huh')
 
@@ -37,7 +37,7 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 
 * __Hosted by:__ [@compiledwrong](https://twitter.com/compiledwrong)
 * __Description:__ Chat about the quirks of working in healthcare tech, signing BAAs, audits, query logging, the incredible frustration of american healthcare payer systems (insight on other countries very welcome!), flat-files, pharmacy APIs and pharmacy switch integration. If you were at HIMSS we'd love to hear a recap/highlights :)
-* __Interest__: [@kf](https://twitter.com/kf) [@aefernandes](https://twitter.com/ae_fernandes) [@dave_yarwood](https://twitter.com/dave_yarwood) [pix0r](https://twitter.com/pix0r)
+* __Interest__: [@kf](https://twitter.com/kf) [@aefernandes](https://twitter.com/ae_fernandes) [@dave_yarwood](https://twitter.com/dave_yarwood) [@pix0r](https://twitter.com/pix0r)
 
 ### The Dutch Call It "Niksen" 
 
