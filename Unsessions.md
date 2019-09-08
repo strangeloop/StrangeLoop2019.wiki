@@ -25,7 +25,7 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 
 * __Hosted by:__ Vaibhav Sagar [@vbhvsgr](https://twitter.com/vbhvsgr)
 * __Description:__ [Nix](https://nixos.org/nix/) is a package manager, and a programming language for writing packages in that package manager, that enables reliable and reproducible software development workflows, e.g. a reproducible dev environment, a package that installs correctly every time, and even pain-free service deployments. In this session I plan to demonstrate packaging and deploying software with Nix, after which I will take questions and/or start a discussion. By the end of the unsession participants should have a working understanding of what problems Nix can solve and how to integrate it into their software development workflows.
-* __Interest__: [@bleggett](https://twitter.com/phanboy_iv) @rfn [@dave_yarwood](https://twitter.com/dave_yarwood) @johnicholas @senorsmile [@absynce](https://twitter.com/absynce) [@joedevivo](https://twitter.com/joedevivo) [@mioalter](https://twitter.com/mioalter) [@pix0r](https://twitter.com/pix0r) @CraigTreptow [@thejdeep](https://twitter.com/thejdeep) [@donutsonhudson](https://twitter.com/donutsonhudson)
+* __Interest__: [@bleggett](https://twitter.com/phanboy_iv) @rfn [@dave_yarwood](https://twitter.com/dave_yarwood) @johnicholas @senorsmile [@absynce](https://twitter.com/absynce) [@joedevivo](https://twitter.com/joedevivo) [@mioalter](https://twitter.com/mioalter) [@pix0r](https://twitter.com/pix0r) @CraigTreptow [@thejdeep](https://twitter.com/thejdeep) [@donutsonhudson](https://twitter.com/donutsonhudson) @logicbomb
 
 ### The State Of Wireless Radio Tech in 2019 (alt. title 'Wow, Bluetooth Sucks Ass, Huh')
 
@@ -44,7 +44,7 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 * __Hosted by:__ Andrew Lenards (gh: [@lenards](https://github.com/lenards), t: [@alenards](https://twitter.com/))
 * __Description:__ In a time when _everything_ can be optimized for productivity, there is **always** something you could be doing. What if we made time to "do nothing" as an antidote to all these _somethings_? The Dutch call it ["Niksen."](https://time.com/5622094/what-is-niksen/) And, as researcher Carolien Hamming is quick to point out, they did _not_ invent or discover this. It has been a thread throughout cultures. Recent research indicates a "purposeless" approach helps manage stress & recover from burnout. Jenny Odell's recent ["How to Do Nothing"](https://www.penguinrandomhouse.com/books/600671/how-to-do-nothing-by-jenny-odell/9781612197494/) even offers this as an approach to "Stand Apart", where choosing to "do nothing" becomes quite meaningful. As a meditating coach, Andrew will provide an introduction topic and offer an _optional_ guided meditation in a technique aptly named "Do Nothing." 
 _(Also, it should be acknowledged this topic sits precariously in a time when choosing to "do nothing" comes out of, or signals, privilege; though, this approach may be an act of self-preservation. The topic is offered for consideration with our context in mind)_
-* __Interest__: [@tennety](https://twitter.com/tennety) @saadasif [@absynce](https://twitter.com/absynce) [@donutsonhudson](https://twitter.com/donutsonhudson) Jimmy @justinhorton
+* __Interest__: [@tennety](https://twitter.com/tennety) @saadasif [@absynce](https://twitter.com/absynce) [@donutsonhudson](https://twitter.com/donutsonhudson) Jimmy @justinhorton @logicbomb
 
 ### Datomic
 
@@ -61,14 +61,14 @@ Blockchains are fun, but in the spirit of StrangeLoop, we’ll host a session of
 ### End-to-end Type Safety with GraphQL
 * __Hosted by:__ João Peixoto [@joaomppeixoto](https://twitter.com/joaomppeixoto), Kristie Howard [@kristiehow](http://twitter.com/kristiehow), Prasanna Gautam [@prasincs](https://twitter.com/prasincs)
 * __Description:__ In most web applications, the frontend and backend of a project are tied together by a REST API, with little-to-no guarantee that changes to the backend or the API will not break the frontend. In this session, we will cover how GraphQL’s strongly typed schema can protect you from ever breaking your client-server API contract again, saving you countless hours on mistakes, typos, and incompatibilities. We will demonstrate how you can use GraphQL tooling to seamlessly explore your API schema with autocomplete, generate custom TypeScript/Flow types based on your API queries, and integrate those types to achieve full type-safety from the backend all the way to the frontend. Join us if you’re curious about GraphQL or if you’ve been using it for years - no matter the level we’re happy to chat!
-* __Interest__: @CraigTreptow @mjec [@yanowitz](https://twitter.com/yanowitz)
+* __Interest__: @CraigTreptow @mjec [@yanowitz](https://twitter.com/yanowitz) @logicbomb
 
 ### Crux - build your own bitemporal database
 
 * __Hosted by:__ Jeremy Taylor [@refset](https://twitter.com/refset), Jon Pither [@jonpither](https://twitter.com/jonpither)
 * __Description:__ [Crux](https://juxt.pro/crux), as featured earlier the same day in "[Temporal Databases for Streaming Architectures](https://www.thestrangeloop.com/2019/temporal-databases-for-streaming-architectures.html)", is an unbundled database that provides bitemporal versioning, eviction and consistent ad-hoc Datalog queries on top of Kafka. We will walk through a few [interplanetary tutorials](https://juxt.pro/blog/posts/crux-tutorial-setup.html), lift the hood on some interesting internals (Clojure!) and give a tour of the user interface. Q&A throughout.
 * __Interest__: [@justinmimbs](https://github.com/justinmimbs),
- [@luciodale](https://github.com/luciodale) [@yanowitz](https://twitter.com/yanowitz)
+ [@luciodale](https://github.com/luciodale) [@yanowitz](https://twitter.com/yanowitz) @logicbomb
 
 ### The divergent histories of particle physics and computing
 
@@ -84,4 +84,4 @@ Blockchains are fun, but in the spirit of StrangeLoop, we’ll host a session of
 
 * __Description:__ I have been working as a web performance engineer at Verizon Media since the last two years. We have been closely analyzing and evaluating various rendering strategies and performance methods, some of which worked and some of which did not. In this talk, I would love to share all those insights and tips on how to build a web application with performance as a first class citizen. At the same time, I will also try to convince you in how having a separate team to manage performance is a win-win. We will be starting all the way down from the network layer and moving on upwards to the application layer to see how we can optimize each step. I will be taking an example web application which isn't that performant and moving towards making it highly performant.
 
-* __Interest__: @luisc
+* __Interest__: @luisc @logicbomb
