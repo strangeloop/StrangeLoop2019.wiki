@@ -35,7 +35,7 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 
 * __Hosted by:__ Ben Leggett [@bleggett](https://twitter.com/phanboy_iv)
 * __Description:__ Let's sit down and chat about various kinds of wireless radio tech (LoRA, LTE (4G/5G/NB), Bluetooth, Sigfox, and stuff I don't know much about like Wize), their positives and negatives, and the current state of PANs/LPWAN/mesh stacks and radio tech for both the tinkerer and commercial uses. This will be less of a directed session and more of a basic overview leading into a Q&A+roundtable chat for the curious and/or the interested.
-* __Interest__: @zyffer, [@donutsonhudson](https://twitter.com/donutsonhudson)
+* __Interest__: @zyffer, [@donutsonhudson](https://twitter.com/donutsonhudson), [@twopoint718](http://twitter.com/twopoint718)
 
 ### Healthcare tech, HIPAA, HITRUST, and PHI
 
