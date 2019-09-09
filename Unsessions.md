@@ -37,7 +37,7 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 
 * __Hosted by:__ [@compiledwrong](https://twitter.com/compiledwrong)
 * __Description:__ Chat about the quirks of working in healthcare tech, signing BAAs, audits, query logging, the incredible frustration of american healthcare payer systems (insight on other countries very welcome!), flat-files, pharmacy APIs and pharmacy switch integration. If you were at HIMSS we'd love to hear a recap/highlights :)
-* __Interest__: [@kf](https://twitter.com/kf) [@aefernandes](https://twitter.com/ae_fernandes) [@dave_yarwood](https://twitter.com/dave_yarwood) [@pix0r](https://twitter.com/pix0r) [@donutsonhudson](https://twitter.com/donutsonhudson)
+* __Interest__: [@kf](https://twitter.com/kf) [@aefernandes](https://twitter.com/ae_fernandes) [@dave_yarwood](https://twitter.com/dave_yarwood) [@pix0r](https://twitter.com/pix0r) [@donutsonhudson](https://twitter.com/donutsonhudson) [@yotambentov](https://twitter.com/yotambentov)
 
 ### The Dutch Call It "Niksen" 
 
