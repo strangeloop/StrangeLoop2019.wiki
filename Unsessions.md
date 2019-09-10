@@ -22,7 +22,7 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 
 * __Hosted by:__ Andrew Turley [@casio_juarez](https://twitter.com/casio_juarez)
 * __Description:__ [Pony](https://ponylang.org) is a type-safe, compiled, actor-based programming language that provides compile-time data safety guarantees. Two of the most interesting features are the reference capability system that guarantees safety by controlling how objects can be shared between actors, and the event-based runtime. In this session I'll ♡spend some time introducing Pony and then answer questions and walk through some code. By the end of the session participants should feel like they know what makes Pony unique and have a good feel for the kinds of problems they might tackle with it.
-* __Interest__: [@dave_yarwood](https://twitter.com/dave_yarwood) @saadasif @seancribbs [@yanowitz](https://twitter.com/yanowitz) @justinhorton
+* __Interest__: [@dave_yarwood](https://twitter.com/dave_yarwood) @saadasif @seancribbs [@yanowitz](https://twitter.com/yanowitz) @justinhorton [@MikeMKH](https://twitter.com/MikeMKH)
 
 
 ### Functional package management and deployment with Nix
@@ -80,4 +80,4 @@ Blockchains are fun, but in the spirit of StrangeLoop, we’ll host a session of
 
 * __Description:__ While studying the history of particle physics, I couldn't help but notice how the early years (1940's‒50's) drove innovations in electronic computing. The first (non-classified) digital computer, ENIAC, was designed by John Mauchly for ballistics, repurposed for the Manhattan Project by John von Neumann, and applied to particle simulations by Nicholas Metropolis—all physicists. By 1957, physicists were building Franckensteins (with a "c"), human-computer interfaces to speed up batch processing of bubble chamber photos. Meanwhile, computer science branched out in a different direction: interactivity, from time-sharing to graphical user interfaces to social networking. Another, often hidden, part of this story is that the majority of the programmers in both worlds were women (all of the ENIAC programmers, for instance). Much of this diversity was lost by the 1980's, when computing entered mainstream culture. I'd like to host an unsession that isn't a formal talk but a meeting to share resources—I'll show pictures, anecdotes, and sources that I've found with the intention of being interrupted by whatever you have to share.
 
-* __Interest__: @luisc
+* __Interest__: @luisc [@MikeMKH](https://twitter.com/MikeMKH)
