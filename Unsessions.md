@@ -22,7 +22,7 @@ This wiki page is for suggestions for Strange Loop 2019 "Unsessions". On the eve
 
 * __Hosted by:__ Andrew Turley [@casio_juarez](https://twitter.com/casio_juarez)
 * __Description:__ [Pony](https://ponylang.org) is a type-safe, compiled, actor-based programming language that provides compile-time data safety guarantees. Two of the most interesting features are the reference capability system that guarantees safety by controlling how objects can be shared between actors, and the event-based runtime. In this session I'll ♡spend some time introducing Pony and then answer questions and walk through some code. By the end of the session participants should feel like they know what makes Pony unique and have a good feel for the kinds of problems they might tackle with it.
-* __Interest__: [@dave_yarwood](https://twitter.com/dave_yarwood) @saadasif @seancribbs [@yanowitz](https://twitter.com/yanowitz) @justinhorton [@MikeMKH](https://twitter.com/MikeMKH)
+* __Interest__: [@dave_yarwood](https://twitter.com/dave_yarwood) @saadasif @seancribbs [@yanowitz](https://twitter.com/yanowitz) @justinhorton [@MikeMKH](https://twitter.com/MikeMKH) @rbishop
 
 
 ### Functional package management and deployment with Nix
