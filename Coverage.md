@@ -1,0 +1,12 @@
+Official:
+
+* [Sessions](https://thestrangeloop.com/2019/sessions.html)
+* [Strange Loop Videos](https://www.youtube.com/playlist?list=PLcGKfGEEONaCToXJZ4Uk1NVW70U3C-Im-)
+* [elm-conf Videos](https://www.youtube.com/playlist?list=PLglJM3BYAMPHuB7zrYkH2Kin2vQOkr2xW)
+* [PWLConf Videos](https://www.youtube.com/playlist?list=PLGRqfvsPiRSgAKk3H9uc5AEH6RaWnY9At)
+* [Pictures](https://photos.thestrangeloop.com)
+* [Liveblog](https://about.sourcegraph.com/strange-loop/)
+
+Blogs, articles, notes:
+
+* [Minutiae #5: Strange Loop, Mantra & Chronoid](https://blog.djy.io/minutiae-5/) - Dave Yarwood
