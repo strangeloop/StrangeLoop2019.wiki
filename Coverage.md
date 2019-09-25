@@ -4,6 +4,7 @@ Official:
 * [Strange Loop Videos](https://www.youtube.com/playlist?list=PLcGKfGEEONaCToXJZ4Uk1NVW70U3C-Im-)
 * [elm-conf Videos](https://www.youtube.com/playlist?list=PLglJM3BYAMPHuB7zrYkH2Kin2vQOkr2xW)
 * [PWLConf Videos](https://www.youtube.com/playlist?list=PLGRqfvsPiRSgAKk3H9uc5AEH6RaWnY9At)
+* [TLA+ Conf Videos](https://www.youtube.com/playlist?list=PLWLcqZLzY8u_Osnz-YPOVrptG1ys73OkR)
 * [Pictures](https://photos.thestrangeloop.com)
 * [Liveblog](https://about.sourcegraph.com/strange-loop/)
 
