@@ -2,7 +2,7 @@ Official:
 
 * [Sessions](https://thestrangeloop.com/2019/sessions.html)
 * [Strange Loop Videos](https://www.youtube.com/playlist?list=PLcGKfGEEONaCToXJZ4Uk1NVW70U3C-Im-)
-* [elm-conf Videos](https://www.youtube.com/playlist?list=PLglJM3BYAMPHuB7zrYkH2Kin2vQOkr2xW)
+* [elm-conf Videos](https://www.youtube.com/playlist?list=PLglJM3BYAMPGsAM4QTka7FwJ0xLPS0mkN)
 * [PWLConf Videos](https://www.youtube.com/playlist?list=PLGRqfvsPiRSgAKk3H9uc5AEH6RaWnY9At)
 * [TLA+ Conf Videos](https://www.youtube.com/playlist?list=PLWLcqZLzY8u_Osnz-YPOVrptG1ys73OkR)
 * [Pictures](https://photos.thestrangeloop.com)
