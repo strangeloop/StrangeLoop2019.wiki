@@ -12,3 +12,4 @@ Blogs, articles, notes:
 
 * [Minutiae #5: Strange Loop, Mantra & Chronoid](https://blog.djy.io/minutiae-5/) - Dave Yarwood
 * [Notes from Strange Loop 2019](https://nlsmith.com/strangeloop-2019/) - NL Smith
+* [My Favorite Talks From Strange Loop 2019](http://stratus3d.com/blog/2019/09/24/my-favorite-talks-from-strange-loop-2019/) - Trevor Brown
